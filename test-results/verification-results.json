@@ -1,0 +1,136 @@
+{
+  "timestamp": "2025-10-29T13:04:53.109Z",
+  "summary": {
+    "total": 25,
+    "passed": 17,
+    "failed": 8,
+    "skipped": 0
+  },
+  "results": [
+    {
+      "name": "Login endpoint",
+      "status": "FAIL",
+      "details": "Unexpected status: 400"
+    },
+    {
+      "name": "Session check endpoint",
+      "status": "PASS",
+      "details": "Status: 200"
+    },
+    {
+      "name": "Forms API",
+      "status": "PASS",
+      "details": "Status: 200 "
+    },
+    {
+      "name": "Submissions API",
+      "status": "FAIL",
+      "details": "Status: 404 "
+    },
+    {
+      "name": "Leads API",
+      "status": "FAIL",
+      "details": "Status: 404 "
+    },
+    {
+      "name": "Completion Pages API",
+      "status": "PASS",
+      "details": "Status: 200 "
+    },
+    {
+      "name": "WhatsApp Conversations API",
+      "status": "FAIL",
+      "details": "Status: 404 "
+    },
+    {
+      "name": "WhatsApp Messages API",
+      "status": "FAIL",
+      "details": "Status: 404 "
+    },
+    {
+      "name": "WhatsApp Labels API",
+      "status": "FAIL",
+      "details": "Status: 404 "
+    },
+    {
+      "name": "Database connection",
+      "status": "PASS",
+      "details": "Successfully connected to database"
+    },
+    {
+      "name": "Table: forms",
+      "status": "PASS",
+      "details": "Table exists"
+    },
+    {
+      "name": "  forms data",
+      "status": "PASS",
+      "details": "Found 0 row(s)"
+    },
+    {
+      "name": "Table: form_submissions",
+      "status": "PASS",
+      "details": "Table exists"
+    },
+    {
+      "name": "  form_submissions data",
+      "status": "PASS",
+      "details": "Found 0 row(s)"
+    },
+    {
+      "name": "Table: leads",
+      "status": "PASS",
+      "details": "Table exists"
+    },
+    {
+      "name": "  leads data",
+      "status": "PASS",
+      "details": "Found 0 row(s)"
+    },
+    {
+      "name": "Table: whatsapp_conversations",
+      "status": "FAIL",
+      "details": "Table not found"
+    },
+    {
+      "name": "Table: whatsapp_messages",
+      "status": "FAIL",
+      "details": "Table not found"
+    },
+    {
+      "name": "Table: completion_pages",
+      "status": "PASS",
+      "details": "Table exists"
+    },
+    {
+      "name": "  completion_pages data",
+      "status": "PASS",
+      "details": "Found 0 row(s)"
+    },
+    {
+      "name": "Route: /login",
+      "status": "PASS",
+      "details": "Status: 200"
+    },
+    {
+      "name": "Route: /formulario",
+      "status": "PASS",
+      "details": "Status: 200"
+    },
+    {
+      "name": "Route: /formulario/admin",
+      "status": "PASS",
+      "details": "Status: 200"
+    },
+    {
+      "name": "Route: /formulario/admin/formularios",
+      "status": "PASS",
+      "details": "Status: 200"
+    },
+    {
+      "name": "Route: /formulario/whatsapp",
+      "status": "PASS",
+      "details": "Status: 200"
+    }
+  ]
+}
